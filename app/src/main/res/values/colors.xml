@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- BASIC -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- MATERIAL / APP -->
+    <color name="md_primary">#0072CE</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#D6ECFF</color>
+    <color name="md_on_primary_container">#001D36</color>
+
+    <color name="md_secondary">#00A3E0</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#CDEFFF</color>
+    <color name="md_on_secondary_container">#001F2A</color>
+
+    <color name="md_tertiary">#2E7D32</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+    <color name="md_tertiary_container">#C8E6C9</color>
+    <color name="md_on_tertiary_container">#0B1F0D</color>
+
+    <color name="md_background">#F5F7FA</color>
+    <color name="md_on_background">#0B1220</color>
+
+    <color name="md_surface">#FFFFFF</color>
+    <color name="md_on_surface">#0B1220</color>
+
+    <color name="md_surface_variant">#EEF2F7</color>
+    <color name="md_on_surface_variant">#334155</color>
+
+    <color name="md_outline">#CBD5E1</color>
+    <color name="md_outline_variant">#E2E8F0</color>
+
+    <color name="md_text_primary">#0B1220</color>
+    <color name="md_text_secondary">#475569</color>
+    <color name="md_text_hint">#94A3B8</color>
+
+    <color name="md_success">#16A34A</color>
+    <color name="md_warning">#F59E0B</color>
+    <color name="md_error">#D32F2F</color>
+    <color name="md_on_error">#FFFFFF</color>
+
+    <!-- PLN ALIASES (so old XML/theme doesn't break) -->
+    <color name="pln_blue_dark">#005AA3</color>
+    <color name="pln_blue_light">#00A3E0</color>
+
+    <!-- ✅ missing ones (fix your error) -->
+    <color name="pln_blue_tosca">#00A3E0</color>
+    <color name="pln_red">#D32F2F</color>
+
+    <color name="pln_background">#F5F7FA</color>
+    <color name="pln_surface">#FFFFFF</color>
+
+    <color name="pln_text_primary">#0B1220</color>
+    <color name="pln_text_secondary">#475569</color>
+
+    <color name="pln_error">#D32F2F</color>
+    <color name="pln_success">#16A34A</color>
+
+    <!-- Chips -->
+    <color name="chip_open_bg">#D6ECFF</color>
+    <color name="chip_open_text">#004A87</color>
+
+    <color name="chip_assigned_bg">#FFF3CD</color>
+    <color name="chip_assigned_text">#7A4E00</color>
+
+    <color name="chip_done_bg">#DCFCE7</color>
+    <color name="chip_done_text">#14532D</color>
+
+    <color name="chip_closed_bg">#E2E8F0</color>
+    <color name="chip_closed_text">#334155</color>
+
+    <!-- Legacy alias biar XML lama gak error -->
+    <color name="app_background">@color/md_background</color>
+    <color name="text_primary">@color/md_text_primary</color>
+    <color name="text_secondary">@color/md_text_secondary</color>
+    <color name="text_hint">@color/md_text_hint</color>
+    <color name="surface">@color/md_surface</color>
+    <color name="outline">@color/md_outline</color>
+
+    <!-- ===== PLN tokens (dipakai di layout) ===== -->
+    <color name="pln_secondary">@color/md_secondary</color>
+    <color name="pln_tertiary">@color/md_tertiary</color>
+
+    <!-- Material3 surface variant alias -->
+    <color name="surface_variant">@color/md_surface_variant</color>
+
+
+    <!-- night surfaces -->
+    <color name="pln_background_night">#0B1220</color>
+    <color name="pln_surface_night">#111A2E</color>
+    <color name="pln_text_secondary_night">#A7B0C0</color>
+
+    <color name="pln_yellow">#FFD100</color>
+    <color name="pln_blue">#005BAC</color>
+
+
+</resources>

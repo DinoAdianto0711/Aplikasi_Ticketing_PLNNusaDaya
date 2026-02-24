@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Theme (boleh tetap AppCompat / MaterialComponents) -->
+    <style name="Theme.EmployeeServiceCenter" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- colors -->
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorPrimaryVariant">@color/md_primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <item name="colorSecondary">@color/md_secondary</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+
+        <item name="android:statusBarColor">@color/md_primary</item>
+    </style>
+
+    <!-- ✅ Ini yang bikin error kamu hilang -->
+    <style name="ShapeCornerMedium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>

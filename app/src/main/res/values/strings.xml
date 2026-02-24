@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EmployeeServiceCenterPLN_Nusa_Daya</string>
+    <string name="manage_user">Manage User</string>
+    <string name="logout">Logout</string>
+    <string name="search">Search</string>
+
+</resources>
